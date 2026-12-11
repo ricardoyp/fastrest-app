@@ -5,8 +5,8 @@ App móvil para pedir en un restaurante sin esperar al camarero. El cliente esca
 Proyecto final del bootcamp de desarrollo web, hecho con **React Native**, **Expo** y **Firebase**.
 
 <p>
-  <img width="300" src="https://github.com/ricardoyp/FinalProject-FastRest/assets/145460649/a145c90e-a738-4429-a69a-6cd0082f7097" alt="Captura del modo cliente">
-  <img width="300" src="https://github.com/ricardoyp/FinalProject-FastRest/assets/145460649/8b5645f7-77df-4d7f-b12f-803cc8fba8c5" alt="Captura del modo administrador">
+  <img width="800" src="https://github.com/ricardoyp/FinalProject-FastRest/assets/145460649/a145c90e-a738-4429-a69a-6cd0082f7097" alt="Captura del modo cliente">
+  <img width="800" src="https://github.com/ricardoyp/FinalProject-FastRest/assets/145460649/8b5645f7-77df-4d7f-b12f-803cc8fba8c5" alt="Captura del modo administrador">
 </p>
 
 ---
